@@ -5,10 +5,10 @@ archivo_csv = 'clientes.csv'
 
 try:
     # Leer el archivo CSV
-    data = pd.read_csv(archivo_csv_base)
+    data = pd.read_csv(archivo_csv_origen)
     
     # Ordenar los datos por nombre
-    data_ordenada = data.sort_values(by='Nombre6')
+    data_ordenada = data.sort_values(by='Nombre10')
     
     # Exportar a Excel
     archivo_excel = 'clientes_ordenados.xlsx'
